@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fresh Bites Food Blog</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div>
+          <a href="#" class="brand">Fresh Bites</a>
+          <p class="tagline">Simple recipes, joyful meals, and food stories.</p>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+          ☰
+        </button>
+        <nav class="site-nav" id="siteNav">
+          <a href="#home">Home</a>
+          <a href="#recipes">Recipes</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <h1>Delicious food stories for every day.</h1>
+          <p>Discover easy recipes, seasonal inspirations, and kitchen tips that make cooking feel warm and fun.</p>
+          <a class="btn" href="#recipes">Browse Recipes</a>
+        </div>
+      </section>
+
+      <section class="posts container" id="recipes">
+        <h2>Latest Recipes</h2>
+        <div class="post-grid">
+          <article class="post-card">
+            <div class="post-image image1"></div>
+            <div class="post-body">
+              <span class="post-category">Breakfast</span>
+              <h3>Avocado Toast with Cherry Tomatoes</h3>
+              <p>Bright, fast, and perfect for a cozy morning. Make it your own with herbs or a sprinkle of chili flakes.</p>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <div class="post-image image2"></div>
+            <div class="post-body">
+              <span class="post-category">Lunch</span>
+              <h3>Roasted Veggie Grain Bowl</h3>
+              <p>Healthy, colorful, and loaded with texture. Prep once and enjoy leftovers all week long.</p>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <div class="post-image image3"></div>
+            <div class="post-body">
+              <span class="post-category">Dessert</span>
+              <h3>Vanilla Berry Yogurt Parfait</h3>
+              <p>Layered sweetness with fresh berries, crunchy granola, and creamy vanilla yogurt for a light treat.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about container" id="about">
+        <h2>About This Blog</h2>
+        <p>Fresh Bites is a small food blog for home cooks who love simple meals and bright ideas. Here you'll find easy-to-follow recipes, seasonal inspiration, and stories about sharing food with friends and family.</p>
+      </section>
+
+      <section class="contact container" id="contact">
+        <h2>Stay in Touch</h2>
+        <p>Join the foodie mailing list and get new recipes delivered to your inbox.</p>
+        <form class="contact-form" id="contactForm">
+          <input type="email" placeholder="Your email" aria-label="Email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="form-message" id="formMessage"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Fresh Bites. Made for simple food stories.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
